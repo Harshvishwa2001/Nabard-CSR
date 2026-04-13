@@ -28,7 +28,7 @@ export default function Sidebar({ children }) {
                     <div className="p-4 group-hover:p-6 border-b border-white/10">
                         <div className="flex items-center gap-3 mt-2">
                             <div className="flex items-center justify-center min-w-10">
-                                <Image src={'/image/logo-nabard.png'} width={56} height={56} alt='logo' className="w-10 h-10 group-hover:w-14 group-hover:h-14 transition-all" />
+                                <Image src={'/image/logo-nabard.png'} width={56} height={56} alt='logo' className="w-10 h-10 bg-white p-1 group-hover:w-14 group-hover:h-14 transition-all" />
                             </div>
                             <span className="font-bold text-[20px] leading-tight text-[#FEF9C2] opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
                                 Nabard CSR <br /> Portal

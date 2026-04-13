@@ -38,7 +38,7 @@ export default function AdminSidebar({ children }) {
                                     width={100}
                                     height={100}
                                     alt='logo'
-                                    className="transition-all duration-300 ease-in-out w-10 h-10 group-hover:w-14 group-hover:h-14" />
+                                    className="transition-all p-1 bg-white duration-300 ease-in-out w-10 h-10 group-hover:w-14 group-hover:h-14" />
                             </div>
                             <span className="font-bold text-[20px] leading-tight text-[#FEF9C2] opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">
                                 Nabard CSR <br /> Portal
