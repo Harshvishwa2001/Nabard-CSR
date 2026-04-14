@@ -41,7 +41,7 @@ export default function Home() {
 
   return (
     <>
-      <div className='flex items-center justify-between py-26 overflow-hidden'>
+      <div className='flex items-center justify-between py-16 overflow-hidden'>
         {/* Part 1 */}
         <div className="relative left-20">
           <Image src={'/image/logo-nabard.png'} alt="logo" width={100} height={100} className="w-16 md:w-18" />
