@@ -41,19 +41,19 @@ export default function Home() {
 
   return (
     <>
-      <div className='flex items-center justify-between py-16 overflow-hidden'>
+      <div className='flex flex-col lg:flex-row items-center justify-between min-h-screen py-6 overflow-hidden'>
         {/* Part 1 */}
-        <div className="relative left-20">
+        <div className="relative left-16">
           <Image src={'/image/logo-nabard.png'} alt="logo" width={100} height={100} className="w-16 md:w-18" />
-          <div className="space-y-6 w-125 tracking-wide">
+          <div className="space-y-6 md:w-xl tracking-wide">
             <h1 className="relative top-4 font-semibold text-2xl md:text-[30px] leading-tight md:leading-10">Welcome to <br />Nabard - CSR Portal</h1>
-            <p className="mt-4 text-base md:text-[16px] text-[#313957]">Manage CSR Projects with Transparency & <br /> Efficiency. <br />An end-to-end platform for CSR project lifecycle</p>
+            <p className="mt-4 text-base md:text-[16px] text-[#313957]">Manage CSR Projects with Transparency & Efficiency. <br />An end-to-end platform for CSR project lifecycle</p>
             <div className="space-x-2">
               <button onClick={() => router.push('/login-admin')} className="py-1 px-6 bg-[#EDEDED] rounded-[58px] text-[#8897AD]">Admin</button>
               <button onClick={() => router.push('/')} className="py-1 px-6 bg-[#0066FF] rounded-[58px] text-white">Company</button>
             </div>
             {/* form login */}
-            <div>
+            <div className="w-full">
               <form className="flex flex-col gap-2" onSubmit={handleSubmit}>
                 {/* Email Field */}
                 <div className="flex flex-col gap-1.5">
@@ -93,20 +93,18 @@ export default function Home() {
           </div>
         </div>
         {/* Part 2 */}
-        <div className="relative ">
+        <div className="">
           <Image
             src={'/image/A2.png'}
             alt="banner"
-            width={1000}
+            width={600}
             height={600}
+            priority
             className={`
-          w-140 h-auto transition-all duration-1000 ease-out object-contain
-          ${isLoaded
-                ? 'translate-x-0 translate-y-0 opacity-100'
-                : 'translate-x-20 translate-y-10 opacity-0'
-              }
-        `}
-          />
+                md:w-140 lg:min-w-full h-auto object-contain transition-all duration-1000 ease-out drop-shadow-2xl
+                ${isLoaded ? 'translate-x-0 opacity-100 scale-100' : 'translate-x-12 opacity-0 scale-95'}
+            `}
+        />
         </div>
       </div>
     </>
