@@ -41,7 +41,7 @@ export default function Page() {
             
             {/* Left Content Column */}
             <div className="w-full lg:w-1/2 flex flex-col items-center lg:items-start">
-                <div className="w-full max-w-md lg:max-w-xl space-y-4 md:space-y-6 tracking-wide">
+                <div className="w-full max-w-md lg:max-w-xl space-y-4 md:space-y-4 tracking-wide">
                     
                     <div className="flex justify-center lg:justify-start">
                         <Image src={'/image/logo-nabard.png'} alt="logo" width={100} height={100} className="w-16 md:w-18" />
